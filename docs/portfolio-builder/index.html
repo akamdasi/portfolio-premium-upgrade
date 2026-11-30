@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Builder Pro | Free Claude Skill by Akam Dasi</title>
+<meta name="description" content="Free Claude skill: build a professional portfolio website from your résumé and LinkedIn, upgrade it to a premium design, and publish it free on GitHub Pages.">
+<link rel="canonical" href="https://akamdasi.github.io/portfolio-builder/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio Builder Pro | Free Claude Skill">
+<meta property="og:description" content="Build your portfolio website with Claude, upgrade it to premium, and publish it free. Step-by-step guide by Akam Dasi.">
+<meta property="og:url" content="https://akamdasi.github.io/portfolio-builder/">
+<meta property="og:image" content="https://raw.githubusercontent.com/akamdasi/portfolio-premium-upgrade/main/assets/before-after.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1120">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Build a professional portfolio website with Claude and publish it free on GitHub Pages","totalTime":"PT1H","tool":[{"@type":"HowToTool","name":"Claude"},{"@type":"HowToTool","name":"GitHub"}],"author":{"@type":"Person","name":"Akam Dasi","url":"https://akamdasi.github.io/"},"step":[{"@type":"HowToStep","name":"Download the skill"},{"@type":"HowToStep","name":"Add the skill to Claude"},{"@type":"HowToStep","name":"Export your LinkedIn profile as a PDF"},{"@type":"HowToStep","name":"Start a chat and send your files"},{"@type":"HowToStep","name":"Fill the gaps"},{"@type":"HowToStep","name":"Choose your look"},{"@type":"HowToStep","name":"Review the preview"},{"@type":"HowToStep","name":"Upgrade to premium"},{"@type":"HowToStep","name":"Publish on GitHub Pages"},{"@type":"HowToStep","name":"Get found on Google and Bing"},{"@type":"HowToStep","name":"Share your link"}]}</script>
+<style>
+:root{--bg:#0B1120;--bg2:#0F1729;--panel:#131C30;--line:rgba(255,255,255,.08);--line2:rgba(227,194,122,.3);--ink:#F4F1EA;--muted:#A9B2C3;--dim:#7A8499;--gold:#E3C27A;--gold2:#F2D9A2;--ok:#46d38a;--serif:'Instrument Serif',Georgia,serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--gold2)}img{max-width:100%;height:auto;display:block}
+[hidden]{display:none!important}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(11,17,32,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1100px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:20px}
+.mono{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--bg);font-size:16px}
+.prog{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.bar{width:140px;height:6px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold2),var(--gold));transition:width .4s}
+.hero{padding:80px 0 40px;text-align:center;background:radial-gradient(800px 400px at 50% -10%,rgba(31,58,107,.7),transparent 70%)}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,80px);line-height:1;margin:0 0 18px}h1 em{color:var(--gold)}
+.lede{color:var(--muted);font-size:19px;max-width:640px;margin:0 auto 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:rgba(255,255,255,.03)}
+.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--bg);border-color:transparent;box-shadow:0 12px 34px -12px rgba(227,194,122,.7)}
+.ba{margin:40px auto 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);width:100%;max-width:900px}
+section{padding:46px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin:0 0 16px}h2 em{color:var(--gold)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+ul.tick{list-style:none;padding:0;margin:0}ul.tick li{position:relative;padding-left:26px;margin:8px 0;color:var(--muted)}ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+ul.tick b{color:var(--ink)}
+.note{font-size:14px;color:var(--dim)}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:20px;transition:border-color .3s,opacity .3s}
+.step.done{border-color:rgba(70,211,138,.45)}
+.step.locked{opacity:.45}
+.step summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:18px 20px}
+.step summary::-webkit-details-marker{display:none}
+.num{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line2);color:var(--gold);font-weight:700}
+.step.done .num{background:var(--ok);border-color:var(--ok);color:#06140c}
+.st{font-weight:600;font-size:17px}.st small{display:block;font-weight:400;color:var(--dim);font-size:13px}
+.chev{color:var(--dim);transition:transform .25s}.step[open] .chev{transform:rotate(180deg)}
+.body{padding:0 20px 20px 78px;color:var(--muted)}@media(max-width:600px){.body{padding:0 18px 18px}}
+.body ol,.body ul{padding-left:20px}.body li{margin:6px 0}.body b{color:var(--ink)}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:999px;background:var(--gold);color:var(--bg);margin-left:6px;vertical-align:2px}
+pre{position:relative;background:#060A14;border:1px solid var(--line);border-radius:14px;padding:16px;overflow:auto;color:#D6DCE8;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap}
+.copy{position:absolute;top:10px;right:10px;border:1px solid var(--line2);background:var(--bg2);color:var(--gold2);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600;cursor:pointer}
+.done-btn{margin-top:14px;border:0;border-radius:999px;padding:11px 18px;font-weight:600;font-size:14px;cursor:pointer;background:var(--gold);color:var(--bg)}
+.step.done .done-btn{background:transparent;color:var(--ok);border:1px solid rgba(70,211,138,.5)}
+.bonus{background:linear-gradient(135deg,rgba(227,194,122,.16),rgba(19,28,48,1) 65%);border:1px solid var(--line2)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin:10px 0}
+details.faq summary{cursor:pointer;padding:16px 18px;font-weight:600;list-style:none}details.faq summary::-webkit-details-marker{display:none}
+details.faq p{margin:0;padding:0 18px 16px;color:var(--muted)}
+.author{display:flex;gap:20px;align-items:center}.author img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--dim);font-size:14px;text-align:center}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:var(--bg);font-weight:600;padding:10px 18px;border-radius:999px;transition:all .3s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="https://akamdasi.github.io/"><span class="mono">AD</span>Portfolio Builder Pro</a>
+ <div class="prog" aria-live="polite"><span id="progTxt">0 of 11 done</span><span class="bar"><i id="progBar"></i></span></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <span class="eyebrow">Free Claude skill · by Akam Dasi</span>
+ <h1>Your portfolio website, <em>built with Claude.</em></h1>
+ <p class="lede">Turn your résumé, LinkedIn and headshot into a professional one-page portfolio. Upgrade it to a premium animated design, then publish it free on GitHub Pages so recruiters can find you.</p>
+ <div class="btns">
+  <a class="btn gold" href="https://github.com/akamdasi/portfolio-premium-upgrade/raw/main/portfolio-builder-pro.zip">Download the skill (free) ↓</a>
+  <a class="btn" href="https://akamdasi.github.io/" target="_blank" rel="noopener">See a live example ↗</a>
+  <a class="btn" href="https://github.com/akamdasi/portfolio-premium-upgrade" target="_blank" rel="noopener">View on GitHub ↗</a>
+ </div>
+ <img class="ba" src="https://raw.githubusercontent.com/akamdasi/portfolio-premium-upgrade/main/assets/before-after.jpg" width="1440" height="581" alt="A portfolio before and after the premium upgrade: light editorial on the left, dark cinematic on the right">
+</div></section>
+
+<section><div class="wrap">
+ <span class="eyebrow">Before you start</span>
+ <h2>What you'll <em>need</em></h2>
+ <div class="grid2">
+  <div class="card"><ul class="tick">
+   <li><b>Your latest résumé</b> (PDF or Word)</li>
+   <li><b>Your LinkedIn profile as a PDF</b> (optional, but it adds detail)</li>
+   <li><b>A professional headshot</b> (square works best)</li>
+   <li><b>Your best numbers</b>: results with real figures you can back up</li>
+   <li><b>Optional:</b> 1 to 3 recommendations, with the person's name and title</li>
+  </ul></div>
+  <div class="card"><ul class="tick">
+   <li><b>A Claude account</b> with Skills available, used on a computer</li>
+   <li><b>Code execution and file creation</b> switched on in Claude's settings</li>
+   <li><b>A free GitHub account</b> to publish your site</li>
+   <li><b>About an hour</b>, much of it while Claude works</li>
+  </ul>
+  <p class="note">Claude's menu names change from time to time. If you can't find Skills, search Claude's help centre for "upload a skill".</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <span class="eyebrow">Step by step</span>
+ <h2>Eleven steps to a <em>live portfolio</em></h2>
+ <p class="note">Tick each step as you finish it. Your progress is saved in this browser.</p>
+ <div class="steps" id="steps">
+
+  <details class="step" data-step="1"><summary><span class="num">1</span><span class="st">Download the skill<small>One ZIP file, about 1 minute</small></span><span class="chev">▾</span></summary><div class="body">
+   <ol><li>Click <a href="https://github.com/akamdasi/portfolio-premium-upgrade/raw/main/portfolio-builder-pro.zip"><b>Download the skill</b></a>.</li>
+   <li>Save <b>portfolio-builder-pro.zip</b> somewhere easy to find. <b>Don't unzip it.</b> Claude needs the ZIP as it is.</li></ol>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="2"><summary><span class="num">2</span><span class="st">Add the skill to Claude<small>About 2 minutes</small></span><span class="chev">▾</span></summary><div class="body">
+   <ol><li>Open <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> on your computer.</li>
+   <li>Go to <b>Customize → Skills</b>.</li>
+   <li>Click <b>+</b>, then <b>+ Create skill</b>, then <b>Upload a skill</b>, and choose the ZIP.</li>
+   <li>Check that <b>Portfolio Builder Pro</b> is in your list and switched on.</li></ol>
+   <p class="note">Can't upload skills on your plan? Skip to the bonus prompt at the bottom of this page and use it on a portfolio you already have.</p>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="3"><summary><span class="num">3</span><span class="st">Export your LinkedIn profile as a PDF<small>Optional, about 2 minutes</small></span><span class="chev">▾</span></summary><div class="body">
+   <ol><li>On a computer, open your LinkedIn profile.</li>
+   <li>Click <b>More</b> (or <b>Resources</b>) under your name, then <b>Save to PDF</b>.</li>
+   <li>Take screenshots of any recommendations you'd like on your site, because the PDF leaves them out.</li></ol>
+   <p class="note">No LinkedIn? That's fine. Your résumé is enough.</p>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="4"><summary><span class="num">4</span><span class="st">Start a chat and send your files<small>About 2 minutes</small></span><span class="chev">▾</span></summary><div class="body">
+   <ol><li>Open a <b>new chat</b> in Claude and type:</li></ol>
+   <pre><button class="copy">Copy</button>Build my portfolio website</pre>
+   <ol start="2"><li>Claude explains what you'll get and asks for your files.</li>
+   <li>Attach your <b>résumé</b>, <b>LinkedIn PDF</b>, <b>headshot</b> and any <b>recommendation screenshots</b> in one message.</li></ol>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="5"><summary><span class="num">5</span><span class="st">Fill the gaps<small>Answer a few quick questions</small></span><span class="chev">▾</span></summary><div class="body">
+   <p>Claude reads everything and lists what's missing or doesn't match, such as a role with no numbers, a certification with no date, or a résumé that disagrees with LinkedIn. You answer with clicks, or choose to skip.</p>
+   <p><b>Nothing gets invented.</b> Anything you skip is left out, not guessed.</p>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="6"><summary><span class="num">6</span><span class="st">Choose your look<small>Style and colour</small></span><span class="chev">▾</span></summary><div class="body">
+   <p>Claude shows small previews with your name, then you pick a foundation style (Light Editorial, Clean Modern or Bold Dark) and an accent colour. You'll get the chance to go premium in step 8.</p>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="7"><summary><span class="num">7</span><span class="st">Review the preview<small>The most important step</small></span><span class="chev">▾</span></summary><div class="body">
+   <ul><li>Check <b>every number, date and job title</b> against your résumé.</li>
+   <li>Click every tab, button and link. Open it on your phone too.</li>
+   <li>Ask for changes in plain words, for example "Change the 2019 date to 2018" or "Use the second headline option".</li>
+   <li>Optional: ask for a <b>matching 2-page résumé PDF</b>.</li></ul>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="8"><summary><span class="num">8</span><span class="st">Upgrade to premium <span class="tag">Bonus</span><small>Dark Cinematic, Light Editorial or Minimal Modern</small></span><span class="chev">▾</span></summary><div class="body">
+   <p>In the same chat, type:</p>
+   <pre><button class="copy">Copy</button>Upgrade my portfolio to premium</pre>
+   <p>Pick a style, a palette (Navy &amp; Gold, Emerald, Cobalt, Crimson, Violet or your own colours), your images and an optional credit. Claude rebuilds the design with premium motion, keeps every fact exactly as it was, adds the SEO and AI-search files, checks its work, and gives you <b>index.html</b>, <b>robots.txt</b>, <b>sitemap.xml</b> and <b>llms.txt</b>.</p>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="9"><summary><span class="num">9</span><span class="st">Publish free on GitHub Pages<small>About 10 minutes</small></span><span class="chev">▾</span></summary><div class="body">
+   <ol><li>Sign in to <a href="https://github.com" target="_blank" rel="noopener">GitHub</a> and click <b>+ → New repository</b>.</li>
+   <li>Name it exactly <b>yourusername.github.io</b>, using your GitHub username in lowercase.</li>
+   <li>Choose <b>Public</b> (required on GitHub's free plan), then <b>Create repository</b>.</li>
+   <li>Click <b>uploading an existing file</b>, drag in all your site files and folders, then <b>Commit changes</b>.</li>
+   <li>Wait up to 10 minutes, then open <b>Settings → Pages → Visit site</b>.</li></ol>
+   <p class="note">To update later, upload the changed file again. It replaces the old one.</p>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="10"><summary><span class="num">10</span><span class="st">Get found on Google and Bing<small>About 20 minutes</small></span><span class="chev">▾</span></summary><div class="body">
+   <ol><li><a href="https://search.google.com/search-console" target="_blank" rel="noopener"><b>Google Search Console</b></a>: add a <b>URL prefix</b> property, verify with the <b>HTML file</b>, submit <b>sitemap.xml</b>, then use <b>URL inspection → Request indexing</b>.</li>
+   <li><a href="https://www.bing.com/webmasters" target="_blank" rel="noopener"><b>Bing Webmaster Tools</b></a>: add your site, verify with the <b>meta tag</b> (Claude can add it for you), and submit the sitemap. Bing's index also feeds AI search tools.</li>
+   <li>Optional: add <b>Google Analytics</b> to see your visitors.</li></ol>
+   <p class="note">Searches for your name usually start working within days to weeks. Broad job-title searches take much longer.</p>
+   <button class="done-btn">Mark as done</button></div></details>
+
+  <details class="step" data-step="11"><summary><span class="num">11</span><span class="st">Share your link<small>Where recruiters will see it</small></span><span class="chev">▾</span></summary><div class="body">
+   <ul><li>LinkedIn: <b>Contact info</b> and your <b>Featured</b> section</li>
+   <li>Your GitHub profile's website field</li>
+   <li>Your résumé, your email signature and every article you write</li></ul>
+   <button class="done-btn">Mark as done</button></div></details>
+ </div>
+ <div class="card" id="congrats" hidden style="margin-top:16px;text-align:center"><h2>Your portfolio is <em>live.</em></h2><p class="note">Share it with me on <a href="https://www.linkedin.com/in/dasiakam" target="_blank" rel="noopener">LinkedIn</a>. I'd love to see it.</p><button class="done-btn" id="reset">Start the checklist again</button></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="card bonus">
+  <span class="eyebrow">Bonus · Works with any AI</span>
+  <h2>Already have a portfolio? <em>Upgrade it.</em></h2>
+  <p style="color:var(--muted)">Built your site some other way? The <b>Premium Upgrade Prompt</b> works in Claude, ChatGPT or Gemini. Paste it in, attach your <b>index.html</b>, and answer four questions.</p>
+  <div class="btns" style="justify-content:flex-start"><a class="btn gold" href="https://github.com/akamdasi/portfolio-premium-upgrade/blob/main/PROMPT.md" target="_blank" rel="noopener">Get the upgrade prompt ↗</a></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <span class="eyebrow">Troubleshooting</span>
+ <h2>Common <em>questions</em></h2>
+ <details class="faq"><summary>I can't find Skills in Claude.</summary><p>Skills need to be available on your plan, and Code execution and file creation needs to be switched on in Settings. If the menu looks different, search Claude's help centre for "upload a skill". You can also use the bonus prompt instead.</p></details>
+ <details class="faq"><summary>My résumé and LinkedIn don't match.</summary><p>That's common. Claude lists each difference and asks which version is right. It never picks one silently.</p></details>
+ <details class="faq"><summary>I don't have numbers for my achievements.</summary><p>Think in terms of time saved, % improvement, scale (users, servers, teams) or frequency. If you truly have none, the story is told without a number. Claude won't make one up.</p></details>
+ <details class="faq"><summary>My site shows a 404 on GitHub.</summary><p>Check that the repository is named exactly yourusername.github.io, that it is public, and that index.html is at the top level rather than inside a folder. Then wait 10 minutes.</p></details>
+ <details class="faq"><summary>My images are broken after publishing.</summary><p>File names in index.html must match the uploaded files exactly, including capital letters and folder names such as assets/.</p></details>
+ <details class="faq"><summary>How do I change something later?</summary><p>Ask Claude for the change in the same chat (or attach your index.html to a new one), then upload the new file to your repository.</p></details>
+ <details class="faq"><summary>Is it really free?</summary><p>Yes. The skill and prompt are free under the MIT License, and GitHub Pages hosting is free for public repositories. You need a Claude plan that supports Skills.</p></details>
+</div></section>
+
+<section><div class="wrap">
+ <div class="card author">
+  <img src="https://akamdasi.github.io/assets/headshot.jpg" width="88" height="88" alt="Akam Dasi">
+  <div><b style="font-family:var(--serif);font-size:24px;font-weight:400">Made by Akam Dasi</b>
+  <p style="margin:6px 0 0;color:var(--muted)">Azure DevOps Engineer with 15+ years in IT, and founder of PrimeSec Academy. I built my own portfolio this way and made the process free for everyone.</p>
+  <p style="margin:8px 0 0"><a href="https://akamdasi.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/dasiakam">LinkedIn</a> · <a href="https://github.com/akamdasi">GitHub</a> · <a href="https://medium.com/@akamdasi">Medium</a></p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Portfolio Builder Pro · Free under the MIT License · Inspired by <a href="https://rhodathebuilder.com" target="_blank" rel="noopener">My Career Portfolio by Rhoda the Builder</a></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+ var KEY='pbp-steps-v1',steps=[].slice.call(document.querySelectorAll('.step')),done={};
+ try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){done={}}
+ function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
+ function render(){var n=0,first=null;steps.forEach(function(s,i){var k=s.dataset.step,d=!!done[k];s.classList.toggle('done',d);s.querySelector('.done-btn').textContent=d?'Done ✓ (undo)':'Mark as done';if(d)n++;else if(first===null)first=i;s.classList.toggle('locked',!d&&first!==null&&i>first)});
+  document.getElementById('progTxt').textContent=n+' of '+steps.length+' done';document.getElementById('progBar').style.width=(n/steps.length*100)+'%';document.getElementById('congrats').hidden=n!==steps.length;return first}
+ steps.forEach(function(s,i){s.querySelector('.done-btn').addEventListener('click',function(){var k=s.dataset.step;done[k]=!done[k];save();var f=render();if(done[k]){s.open=false;if(f!==null){steps[f].open=true;steps[f].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})}}})});
+ var f=render();if(f!==null)steps[f].open=true;
+ document.getElementById('reset').addEventListener('click',function(){done={};save();var f=render();steps[0].open=true;steps[0].scrollIntoView({block:'center'})});
+ var toast=document.getElementById('toast');
+ document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.textContent.replace(/^Copy/,'').trim();var ok=function(){toast.textContent='Copied';toast.classList.add('show');setTimeout(function(){toast.classList.remove('show')},1600)};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,function(){});else ok()})});
+})();
+</script>
+</body>
+</html>
